@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>VINYL CAFE</title> 
+        <link rel="icon" href="favicon.png"
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com"crossorigin>
+        <link href="https://fonts.googleapis.com/css2family=Cormorant+Garamond:wght@500;600&family=shippori+Minsho:wght@500;700&display=swap" rel="stylesheet">
+        <style>
+            body {
+                background-color: #2b2118;
+                color: #f5e6b3;
+                font-family: sans-serif;
+                margin:0;
+                background: radial-gradient(circle at 50% 0% #4a3421 0% #2b2118 55%, #1a130d 100%);
+            }
+            h1 {
+                text-align: center;
+                padding: 40px 0;
+            }
+            .catch {
+                text-align: center;
+                color: #c9a87c;
+                animation: glow 2.5s ease-in-out infinite alternate;
+            }
+            h2 {
+                text-align: center;
+                color: #c9a87c;
+                margin-top: 60px;
+            }
+            ul {
+                list-style: none;
+                padding: 0;
+                max-width: 400px;
+                margin: 0 auto;
+            }
+            li {
+                display: flex;
+                justify-content: space-between;
+                padding: 12px 0;
+                border-bottom: 1px solid #4a3828;
+                align-items:center;
+            }
+            table {
+                margin: 0 auto;
+                width: 400px;
+                border-collapse: collapse;
+            }
+            th,td {
+                text-align: left;
+                padding: 8px;
+                border-bottom: 1px solid #4a3828;
+            }
+            footer {
+                text-align: center;
+                color: #c9a87c;
+                padding: 24px;
+                margin-top: 40px;
+                border-top: 1px solid #4a3828;
+            }
+            li {
+                transition: background-color 0.3s;
+            }
+            li:hover {
+                background-color: #3a2c1e;
+            }
+            h1 {
+                letter-spacing: 0.2em;
+                animation: fadein 1.5s;
+            }
+            @keyframes fadein {
+                from {
+                    opacity: 0;
+                    taransform: translateY(10px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+            h2 {
+                letter-spacing: 0.15em;
+                margin-top: 48px;
+            }
+            .record {
+                width: 120px;
+                height: 120px;
+                margin: 24px auto;
+                border-radius: 50%;
+                background: 
+                  radial-gradient(circle,#2b2118 0 4%, #c9a87c 5% 18%, transparent 19%),
+                  repeating-radial-gradient(circle, #111 0 2px, #1e1e1e 2px 4px);
+                  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+                animation: spin 6s linear infinite;
+                position: relative;
+            }
+            .record::after {
+                content:"";
+                position: absolute;
+                top: 14px;
+                left: 50%;
+                width: 10px;
+                height: 10px;
+                border-radius: 50%;
+                background-color: #f5e6d3;
+            }
+            @keyframes spin {
+                from {
+                    transform: rotate(0deg);
+                }
+                to{
+                    transform: rotate(360deg);
+                }
+            }
+            @keyframes glow {
+                from {
+                    text-shadow: 0 0 6px rgba(225, 140, 40,0.35);
+                }
+                to {
+                    text-shadow: 0 0 16px rgba(255,140,40,0.75);
+                }
+            }
+            body {
+                font-family: "Shippori Mincho", serif;
+            }
+            h1.h2 {
+                font-family: "Cormorant Gramond","shippori Mincho",serif
+            }
+            nav {
+                text-align: center;
+                padding: 16px;
+            }
+            nav a {
+                color: #c9a87c;
+                text-decoration: none;
+                margin: 0 16px;
+                letter-spacing: 0.1em;
+            }
+            nav a:hover {
+                color: #f5e6b3;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            .consept {
+                text-align: center;
+                line-height: 2;
+                max-width: 480px;
+                margin: 0 auto;
+                padding: 0 16px;
+            }
+            @media (max-width: 600px) {
+                h1 {
+                    font-size: 32px;
+                }
+                nav a {
+                    margin: 0 8px;
+                    font-size: 14px;
+                }
+                ul {
+                    max-width: 90%;
+                }
+                table {
+                    width: 90%;
+                }
+            }
+            .hero {
+                display: block;
+                width: 90%;
+                max-width: 720px;
+                height: 360px;
+                object-fit: cover;
+                margin: 32px auto;
+                border-radius: 16px;
+            }
+            .record-photo {
+                display: block;
+                width: 90%;
+                max-width: 560pc;
+                height: 300px;
+                object-fit: cover;
+                margin: 32px auto;
+                border-radius: 16px;
+            }
+            .news {
+                max-width: 560px;
+            }
+            .news li {
+                justify-content: flex-start;
+                gap: 16px;
+                padding: 12px 0;
+            }
+            .access {
+                text-align: center;
+                line-height: 2;
+            }
+            .fade {
+                opacity: 0;
+                transform: translateY(20px);
+                transition: opacity 0.8s,transform 0.8s;
+            }
+
+            .fade.show {
+                opacity: 1;
+                transform: translateY(0);
+            }
+            h3 {
+                text-align: center;
+                color: #c9a87c;
+                letter-spacing: 0.15em;
+                margin-top: 32px;
+            }
+            .menu-columns {
+                display: flex;
+                justify-content: center;
+                gap: 48px;
+                flex-wrap: wrap;
+            }
+            h3::after {
+                content: "";
+                display: block;
+                width: 40px;
+                height: 1px;
+                background-color: #c9a87c;
+                margin: 8px auto 0;
+            }
+            h2::after {
+                content: "";
+                display: block;
+                width: 40px;
+                height: 1px;
+                background-color: #c9a87c;
+                margin: 8px auto 0;
+            }
+            .marquee {
+                overflow: hidden;
+                white-space: nowrap;
+                border-top: 1px solid #4a3828;
+                border-bottom: 1px solid #4a3828;
+                padding: 12px 0;
+                margin: 8px auto 40px;
+                color: #c9a87c;
+                font-size: 14px;
+                letter-spacing: 0.25em;
+            }
+            .marquee span {
+                display: inline-block;
+                animation: marquee-move 18s linear infinite;
+            }
+            @keyframes marquee-move {
+                from {
+                    transform: translateX(0);
+                }
+                to {
+                    transform: translateX(-50%);
+                }
+            }
+            .menu-Columns {
+                background-color: rgba(255,255,255,0.04);
+                border: 1px solid #4a3828;
+                border-radius: 16px;
+                padding: 24px;
+                max-width: 1000px;
+                margin: 0 auto;
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <a href="#MENU">MENU</a>
+            <a href="#FOOD">FOOD &amp; DESSERT</a>
+            <a href="#INFO">INFO</a>
+        </nav>
+        <h1>VINYL CAFE</h1>
+        <p class="catch">暖炉の火と、レコードの音と。</p>
+        <img class="hero" src="hero.jpg" alt="VINYL CAFEの店内">
+        <div class="record"></div>
+        <h2 id="consept">CONCEPT</h2>
+        <p class="consept">音楽と火と、木の香り。<br>日常から少し離れて、ほっとするひとときを。</p>
+        <img class="record-photo" src="record.jpg" alt="レコードプレイヤー">
+        <div class="marquee"><span>VINYL CAFE 🔹FIREPLACE🔹RECORDS🔹COFFEE🔹VINYL CAFE🔹FIREPLACE🔹RECORDS🔹COFFEE🔹</span></div>
+        <div class="menu-columns">
+        <div>
+        <h3>COFFEE</h3>
+        <ul>
+            <li><span>エスプレッソ (Espresso)</span><span>￥450</span></li>
+            <li><span>アメリカーノ (Americano)</span><span>￥500</span></li>
+            <li><span>フラットホワイト (Flat White)</span><span>￥650</span></li>
+            <li><span>カフェラテ (Cafe Latte)</span><span>￥650</span></li>
+            <li><span>カプチーノ (Cappuccino)</span><span>￥650</span></li>
+            <li><span>カフェモカ (Cafe Mocha)</span><span>￥700</span></span></li>
+            <li><span>ヘーゼルナッツラテ(Hazelnut Latte)</span><span>￥650</span></li>
+            </ul>
+        </div>
+        <div>
+        <h3>SOFT DRINK</h3>
+        <ul>
+            <li><span>ホットティー　(Hot Tea)</span><span>￥650</span></li>
+            <li><span>チャイラテ (Chai Latte)</span><span>￥700</span></li>
+            <li><span>オレンジジュース (Orange Juice)</span><span>￥500</span></li>
+            <li><span>リンゴジュース (Apple Juice)</span><span>￥500</span></li>
+            <li><span>炭酸水 (Sparkling Water)</span><span>￥500</span></li>
+            <li><span>ジンジャエール (Ginger Ale)</span><span>￥650</span></li>
+            <li><span>ホットチョコレート (Hot Chocolate)</span><span>￥700</span></li>
+            <li><span>ホットミルク (Hot Milk)</span><span>￥500</span></li>
+        </ul>
+        </div>
+        </div>
+        <div class="menu-columns">
+        <div>
+        <h2 id="FOOD">FOOD</h2>
+        <ul>
+            <li><span>クロワッサン (Croissant)</span><span>￥700</span></li>
+            <li><span>クロックムッシュ (Croque Monsieur)</span><span>￥950</span></li>
+            <li><span>フレンチトースト (French Toast)</span></span><span>￥1050</span></li>
+            <li><span>グラノーラヨーグルト (Granola Yogurt)</span><span>￥850</span></li>
+            <li><span>キッシュ(Quiche)</span><span>￥1300</span></li>
+            <li><span>スープ (Soup)</span><span>￥1000</span></li>
+            <li><span>ホットサンド (Hot Sandwich)</span><span>￥950</span></li>
+        </ul>
+        </div>
+        <div>
+        <h2 id="DESSERT">DESSERT</h2>
+        <ul>
+            <li><span>フォンダンショコラ (Fondant au Chocolat)</span><span>￥900</span></li>
+            <li><span>バスクチーズケーキ　(Basque Cheesecake)</span><span>￥900</span></li>
+            <li><span>アップルパイ　(Apple Pie)</span><span>￥900</span></li>
+            <li><span>ティラミス(Tiramisu)</span><span>￥900</span></li>
+            <li><span>プリン (Pudding)</span><span>￥750</span></li>
+            <li><span>スコーン(Scone)</span><span>￥600</span></li>
+        </ul>
+        </div>
+        </div>
+        <h2 id="news">NEWS</h2>
+        <ul class="news fade">
+            <li><span> 2026.12.20</span><span>冬の新メニューホットチョコレートがはじまりました。</span></li>
+            <li><span> 2026.12.15</span><span>年末年始の営業時間のお知らせ。</span></li>
+            <li><span> 2026.12.01</span><span>レコードのリクエスト受付を始めました。</span></li>
+        </ul>
+        <h2 id="INFO">SHOP INFO</h2>
+        <table>
+            <tr><th>住所</th><td>静岡県</td></tr>
+            <tr><th>営業時間</th><td>8:30~17:00</td></tr>
+            <tr><th>定休日</th><td>水曜日</td></tr>
+        </table>
+        <h2 id="acces">ACCESS</h2>
+        <p class="access">静岡の山間にある小さなカフェです。<br>お車でのご来店がおすすめです。</p>
+        <footer>©2026 VINYL CAFE</footer>
+        <script>
+            const targets = document.querySelectorAll('.fade');
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('show');
+                }
+                });
+            });
+            targets.forEach(function(target) {
+                observer.observe(target );
+                });
+        </script>        
+    </body>
+    </html>
